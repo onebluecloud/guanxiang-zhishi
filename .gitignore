@@ -1,0 +1,21 @@
+# 编译期原料与本地产物，永远不进仓库
+corpus/
+src/
+build/
+dist/
+scratchpad/
+*.pdf
+*.epub
+*.azw3
+*.mobi
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
